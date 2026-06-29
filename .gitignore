@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ultralytics
+runs/
+
+# Model Weights
+*.pt
+*.pth
+
+# Dataset
+dataset/cifar-10-batches-py/
+dataset/train/
+dataset/test/
+dataset/synthetic/
+dataset/synthetic_limited/
+dataset/*cache
+dataset/*.tar.gz
+
+# Training Outputs
+attacker/weights/
+baseline_model/weights/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
